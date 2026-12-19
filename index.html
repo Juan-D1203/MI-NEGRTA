@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#09010d">
+    <meta name="description" content="Una sorpresa especial para Maria Camila Giraldo Diaz">
+    <title>Para Maria Camila ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="matrix" aria-hidden="true"></canvas>
+
+<main class="container">
+    <article class="love-card">
+        <div class="card-glow" aria-hidden="true"></div>
+        <header class="card-header">
+            <span class="eyebrow"><span class="eyebrow-heart">♥</span> UNA CARTA PARA TI</span>
+            <span class="since">JUNTOS DESDE <time datetime="2026-05-05">05 · 05 · 2026</time></span>
+        </header>
+
+        <div class="hero-heart" aria-hidden="true">
+            <svg class="hero-heart-art" viewBox="0 0 220 205">
+                <defs>
+                    <linearGradient id="heroHeartGradient" x1="25" y1="15" x2="185" y2="190" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#ffb5d3"/>
+                        <stop offset=".48" stop-color="#ff4c94"/>
+                        <stop offset="1" stop-color="#b52470"/>
+                    </linearGradient>
+                    <filter id="heroHeartGlow" x="-60%" y="-60%" width="220%" height="220%">
+                        <feGaussianBlur stdDeviation="9" result="blur"/>
+                        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                </defs>
+                <path d="M110 190C97 178 17 122 17 67 17 25 69 11 110 57 151 11 203 25 203 67 203 122 123 178 110 190Z" fill="url(#heroHeartGradient)" filter="url(#heroHeartGlow)"/>
+                <path d="M42 67C43 43 65 34 83 44" fill="none" stroke="#fff" stroke-linecap="round" stroke-opacity=".62" stroke-width="4"/>
+            </svg>
+            <span class="heart-initials">M<span>&</span>J</span>
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+        </div>
+
+        <p class="dedication">PARA MI ENFERMERA FAVORITA</p>
+        <h1 id="page-title">MI NEGRITA HERMOSA</h1>
+        <p class="full-name">de TABAREZ</p>
+        <p class="message">
+            Tienes el don de cuidar el mundo con tus manos y de hacer que mi mundo sea más bonito con solo estar en él.
+        </p>
+
+        <div class="divider" aria-hidden="true"><span>♥</span></div>
+        <p class="signature">Con todo mi amor,<br><strong>Juan David Tabarez Sanchez</strong></p>
+
+        <button id="surpriseButton" type="button" aria-controls="surpriseMessage" aria-expanded="false">
+            <span>Abrir mi sorpresa</span><span class="button-heart" aria-hidden="true">♥</span>
+        </button>
+        <p class="button-hint">Hecha especialmente para ti <span>✦</span></p>
+
+        <section class="song-card" aria-label="Nuestra canción">
+            <span class="song-disc" aria-hidden="true">♫</span>
+            <span class="song-details">
+                <strong>Nuestra canción</strong>
+                <span>Así es nuestro amor · Luis Alfonso</span>
+            </span>
+            <button id="songPlayButton" class="song-play-button" type="button" aria-label="Reproducir Así es nuestro amor">
+                <span aria-hidden="true">▶</span>
+            </button>
+        </section>
+    </article>
+
+    <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+    <div id="songPlayerDialog" class="music-overlay hidden" role="dialog" aria-modal="true" aria-label="Nuestra canción: Así es nuestro amor">
+        <button id="closeSongPlayer" class="close-surprise" type="button" aria-label="Cerrar reproductor">×</button>
+        <div class="music-player-card">
+            <p class="music-player-kicker">PARA LOS DOS</p>
+            <h2>Así es nuestro amor</h2>
+            <p class="music-player-artist">Luis Alfonso</p>
+            <audio id="songPlayer" controls preload="metadata">
+                <source src="assets/LUIS123.mp3" type="audio/mpeg">
+                Tu navegador no puede reproducir este archivo de audio.
+            </audio>
+            <p id="audioPlaybackStatus" class="music-player-note" role="status" aria-live="polite">
+                Nuestra canción, para escucharla juntitos. <span>♥</span>
+            </p>
+        </div>
+    </div>
+
+    <div id="surpriseMessage" class="surprise-overlay hidden" role="dialog" aria-modal="true" aria-label="Una sorpresa de amor para Maria Camila">
+        <button id="closeSurprise" class="close-surprise" type="button" aria-label="Cerrar sorpresa">×</button>
+        <p class="surprise-kicker">UN SENTIMIENTO, EN CADA IDIOMA</p>
+        <div class="giant-heart">
+            <svg class="heart-fallback" viewBox="0 0 520 470" aria-hidden="true">
+                <defs>
+                    <linearGradient id="fallbackHeartGradient" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#ff174f"/>
+                        <stop offset="100%" stop-color="#3d001a"/>
+                    </linearGradient>
+                </defs>
+                <path d="M260 470 C220 430 28 300 28 155 C28 28 178 -10 260 105 C342 -10 492 28 492 155 C492 300 300 430 260 470 Z" fill="url(#fallbackHeartGradient)"/>
+            </svg>
+            <canvas id="loveMatrixHeart" class="love-matrix-heart" width="520" height="470" aria-label="Corazón con te amo en muchos idiomas"></canvas>
+            <div class="giant-heart-text">
+                <span class="giant-names">MARIA CAMILA</span>
+                <strong>TE AMO</strong>
+                <span>— JUAN DAVID —</span>
+            </div>
+        </div>
+        <p class="surprise-caption">
+            En todos los idiomas, en todos mis días. <span>♥</span>
+        </p>
+    </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
